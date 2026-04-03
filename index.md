@@ -15,14 +15,21 @@ System.out.println("Hello world");
 std::cout << "Hello world" << std::endl;
 ```
 
-- Golang
-- Javascript
-- Java
-- C++
+1. Golang
+2. Javascript
+3. Java
+4. C++
+
+# Courses Taking
+
+- CSE 110
+- CSE 120
+- CSE 105
+- CSE 150B
 
 # Task lists
-1. CSE 110 Lab1
-2. CSE 120 Project 1
-3. CSE 150B Project Assignment 1
+- [x] CSE 110 Lab1
+- [ ] CSE 120 Project 1
+- [ ] CSE 150B Project Assignment 1
 
 [Go to the TOP](#yezhi)
