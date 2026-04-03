@@ -25,4 +25,4 @@ std::cout << "Hello world" << std::endl;
 - CSE 120 Project 1
 - CSE 150B Project Assignment 1
 
-[Go to the TOP](#yezhi-Wu)
+[Go to the TOP](#yezhi)
