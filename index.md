@@ -21,8 +21,8 @@ std::cout << "Hello world" << std::endl;
 - C++
 
 # Task lists
-- CSE 110 Lab1
-- CSE 120 Project 1
-- CSE 150B Project Assignment 1
+1. CSE 110 Lab1
+2. CSE 120 Project 1
+3. CSE 150B Project Assignment 1
 
 [Go to the TOP](#yezhi)
